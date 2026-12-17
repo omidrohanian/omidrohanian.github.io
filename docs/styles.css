@@ -247,3 +247,109 @@ a.quarto-color-scheme-toggle:focus-visible {
     transition: none;
   }
 }
+
+
+/* Homepage latest notebook */
+.latest-notebook {
+  margin-top: 0.8rem;
+}
+
+#latest-notebook .quarto-post {
+  border: none;
+  padding: 0;
+  margin: 0.6rem 0;
+}
+
+#latest-notebook .listing-title {
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+#latest-notebook .listing-description {
+  font-size: 0.9rem;
+}
+
+#latest-notebook .listing-date {
+  font-size: 0.8rem;
+}
+
+/* Compact homepage notebook highlight */
+.latest-notebook .quarto-listing {
+  margin: 0.4rem 0;
+  padding: 0;
+}
+
+.latest-notebook .quarto-post {
+  display: flex !important;
+  flex-direction: column;
+  gap: 0.35rem;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  min-height: 0;
+}
+
+.latest-notebook .quarto-post .body,
+.latest-notebook .quarto-post .metadata {
+  width: 100% !important;
+  flex: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.latest-notebook .listing-title {
+  font-size: 1.05rem !important;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.latest-notebook .listing-title a {
+  color: var(--site-accent-dark);
+  font-weight: 600;
+}
+
+.latest-notebook .listing-description a {
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.latest-notebook .listing-description p {
+  margin: 0.3rem 0;
+}
+
+.latest-notebook .metadata {
+  order: -1;
+}
+
+.latest-notebook .listing-date {
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.latest-notebook .listing-pagination {
+  display: none;
+}
+
+/* Compact homepage highlights */
+.latest-highlight {
+  padding: 0.65rem 0.85rem;
+  margin: 0.8rem 0;
+  line-height: 1.5;
+}
+
+.latest-notebook .listing-title {
+  font-size: 1rem !important;
+}
+
+.latest-notebook .metadata {
+  order: 1;
+}
+
+.latest-notebook .quarto-post {
+  gap: 0.15rem;
+}
+
+.latest-notebook .quarto-listing {
+  margin-bottom: 0;
+}

@@ -21,6 +21,18 @@ about:
       url: https://scholar.google.co.uk/citations?user=dwWwU0UAAAAJ&hl=en
 image: img/omid_rohanian.jpg
 comments: false
+listing:
+  - id: latest-notebook
+    contents:
+      - "posts/*/*.qmd"
+      - "posts/*/*.ipynb"
+    type: default
+    sort: "date desc"
+    max-items: 1
+    fields: [title, description, date]
+    categories: false
+    filter-ui: false
+    sort-ui: false
 ---
 
 I develop natural language processing and machine learning methods for analysing text, clinical and biomedical data, registry data, and other complex datasets.
@@ -28,5 +40,14 @@ I develop natural language processing and machine learning methods for analysing
 My work spans biomedical and clinical NLP, efficient language models, large language models, and text-as-data methods for social data science. I am especially interested in language technologies that are useful, efficient, and critically evaluated in the settings where they are deployed.
 
 :::: {.latest-highlight}
-[Latest]{.latest-label} **[Arbitration Failure, Not Perceptual Blindness](https://arxiv.org/abs/2604.09364)** was accepted at [COLM 2026](https://colmweb.org/). The paper studies cases where vision-language models encode the relevant visual evidence but still follow conflicting linguistic priors.
+[Latest Research]{.latest-label} **[Arbitration Failure, Not Perceptual Blindness](https://arxiv.org/abs/2604.09364)** was accepted at [COLM 2026](https://colmweb.org/). The paper studies cases where vision-language models encode the relevant visual evidence but still follow conflicting linguistic priors.
+::::
+
+
+:::: {.latest-highlight .latest-notebook}
+[Latest from the Notebook]{.latest-label}
+
+::: {#latest-notebook}
+:::
+
 ::::

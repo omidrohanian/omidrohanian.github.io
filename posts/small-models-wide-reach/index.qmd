@@ -3,7 +3,7 @@ title: "Small models, wide reach: NLPIE Research after 1.67 million downloads"
 date: 2026-12-17
 author: "Omid Rohanian"
 categories: [nlp, research]
-description: "A retrospective on NLPIE Research, its open models and their reach, from compact biomedical encoders to instruction-tuned language models."
+description: "A retrospective on NLPIE Research."
 image: nlpie-downloads-2026-12-17.png
 page-layout: article
 title-block-banner: false
