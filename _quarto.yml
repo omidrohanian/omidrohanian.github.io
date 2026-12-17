@@ -1,8 +1,11 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - googleab1e55810d3b8606.html
 
 website:
+  site-url: https://omidrohanian.github.io
   title: "OR"
   description: "Omid Rohanian is an Assistant Professor at SODAS, University of Copenhagen, working across NLP, machine learning, biomedical AI, and social data science."
   navbar:

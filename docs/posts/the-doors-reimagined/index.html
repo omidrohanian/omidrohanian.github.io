@@ -134,11 +134,15 @@ require(['plotly'], function(Plotly) {
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="The Doors Reimagined – OR">
 <meta property="og:description" content="A revisit of an earlier notebook on the music band The Doors.">
-<meta property="og:image" content="/img/jim_cloud_reimagined.png">
+<meta property="og:image" content="https://omidrohanian.github.io/img/jim_cloud_reimagined.png">
 <meta property="og:site_name" content="OR">
+<meta property="og:image:height" content="1462">
+<meta property="og:image:width" content="1321">
 <meta name="twitter:title" content="The Doors Reimagined – OR">
 <meta name="twitter:description" content="A revisit of an earlier notebook on the music band The Doors.">
-<meta name="twitter:image" content="/img/jim_cloud_reimagined.png">
+<meta name="twitter:image" content="https://omidrohanian.github.io/img/jim_cloud_reimagined.png">
+<meta name="twitter:image-height" content="1462">
+<meta name="twitter:image-width" content="1321">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -2789,7 +2793,7 @@ Most important emotional turns</code></pre>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/omidrohanian\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

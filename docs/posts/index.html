@@ -172,11 +172,15 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="The Notebook – OR">
 <meta property="og:description" content="Omid Rohanian is an Assistant Professor at SODAS, University of Copenhagen, working across NLP, machine learning, biomedical AI, and social data science.">
-<meta property="og:image" content="../posts/small-models-wide-reach/nlpie-downloads-2026-12-17.png">
+<meta property="og:image" content="https://omidrohanian.github.io/posts/small-models-wide-reach/nlpie-downloads-2026-12-17.png">
 <meta property="og:site_name" content="OR">
+<meta property="og:image:height" content="860">
+<meta property="og:image:width" content="1520">
 <meta name="twitter:title" content="The Notebook – OR">
 <meta name="twitter:description" content="Omid Rohanian is an Assistant Professor at SODAS, University of Copenhagen, working across NLP, machine learning, biomedical AI, and social data science.">
-<meta name="twitter:image" content="../posts/small-models-wide-reach/nlpie-downloads-2026-12-17.png">
+<meta name="twitter:image" content="https://omidrohanian.github.io/posts/small-models-wide-reach/nlpie-downloads-2026-12-17.png">
+<meta name="twitter:image-height" content="860">
+<meta name="twitter:image-width" content="1520">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -673,7 +677,7 @@ Omid Rohanian
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/omidrohanian\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

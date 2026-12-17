@@ -112,11 +112,11 @@ gtag('config', '395640625', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="OR">
 <meta property="og:description" content="Omid Rohanian is an Assistant Professor at SODAS, University of Copenhagen, working across NLP, machine learning, biomedical AI, and social data science.">
-<meta property="og:image" content="../img/minialbert.jpg">
+<meta property="og:image" content="https://omidrohanian.github.io/img/minialbert.jpg">
 <meta property="og:site_name" content="OR">
 <meta name="twitter:title" content="OR">
 <meta name="twitter:description" content="Omid Rohanian is an Assistant Professor at SODAS, University of Copenhagen, working across NLP, machine learning, biomedical AI, and social data science.">
-<meta name="twitter:image" content="../img/minialbert.jpg">
+<meta name="twitter:image" content="https://omidrohanian.github.io/img/minialbert.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -443,7 +443,7 @@ gtag('config', '395640625', { 'anonymize_ip': true});
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/omidrohanian\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
