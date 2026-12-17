@@ -12,6 +12,6 @@ description: "Our 2023 paper *On the effectiveness of compact biomedical transfo
 Our 2023 paper on biomedical NLP has been recently chosen as one of only two Best Papers in NLP worldwide by the Yearbook of the [International Medical Informatics Association](https://en.wikipedia.org/wiki/International_Medical_Informatics_Association) (IMIA 2024). 
 This award appears in IMIA’s _Yearbook (2024 Edition)_, which compiles the most influential contributions to global medical informatics. In a field that’s always on the move, this recognition shows the lasting resonance of our work.
 
-Our suite of specialised models headlined by [CompactBioBERT](https://huggingface.co/nlpie/compact-biobert) has passed 2 million downloads in just 18 months (over 170 K this month alone). For the full model suite visit [our curated collection on Hugging Face](https://huggingface.co/collections/nlpie/compact-biomedical-models-67b743269107c46e94ad97f4)
+Our suite of specialised models headlined by [CompactBioBERT](https://huggingface.co/nlpie/compact-biobert) has recorded more than 1.5 million downloads. For the full model suite visit [our curated collection on Hugging Face](https://huggingface.co/collections/nlpie/compact-biomedical-models-67b743269107c46e94ad97f4)
 
 The original paper: [On the effectiveness of compact biomedical transformers](https://academic.oup.com/bioinformatics/article/39/3/btad103/7056640?login=false)

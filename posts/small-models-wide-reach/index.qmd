@@ -1,0 +1,92 @@
+---
+title: "Small models, wide reach: NLPIE Research after 1.67 million downloads"
+date: 2026-12-17
+author: "Omid Rohanian"
+categories: [nlp, research]
+description: "A retrospective on NLPIE Research, its open models and their reach, from compact biomedical encoders to instruction-tuned language models."
+image: nlpie-downloads-2026-12-17.png
+page-layout: article
+title-block-banner: false
+---
+
+When I looked up the download figures for our models on Hugging Face this week, one figure stood out. CompactBioBERT alone had clocked up 1,272,323 downloads. Yet in the past month, two of our smallest models had each been downloaded more often.
+
+My collaborators and I have released 23 public models under the name [NLPIE Research](https://huggingface.co/nlpie). Between them, they’ve recorded **1,671,520 downloads**. I was curious to see what had become of the models since we published the papers.
+
+## Where it came from
+
+I registered nlpie.com in 2016, during my PhD at the University of Wolverhampton. The first biomedical models came six years later, while I was working in the Department of Engineering Science at the University of Oxford.
+
+At the time, BioBERT was a natural starting point for anyone working with biomedical text. It had 110 million parameters. We wanted to know how much of its performance we could keep if we had to make do with a fraction of that.
+
+## What we released
+
+Our work gradually expanded to include new model architectures and instruction-tuned generative language models.
+
+- **Compact biomedical encoders.** We trained six models ranging from 15 million to 65 million parameters, including CompactBioBERT, DistilBioBERT, TinyBioBERT and BioMobileBERT. Across three biomedical tasks, our distilled models retained up to 98.8% of BioBERT-v1.1’s performance. [Bioinformatics, 2023](https://doi.org/10.1093/bioinformatics/btad103)
+- **Compact clinical encoders.** DistilClinicalBERT, TinyClinicalBERT, ClinicalMobileBERT and related models for clinical notes, plus versions fine-tuned for clinical entity recognition ([Natural Language Engineering](https://www.cambridge.org/core/journals/natural-language-engineering/article/lightweight-transformers-for-clinical-natural-language-processing/BEF81FDE6E12B9DC5AD4906AE67CDDEB)).
+- **MiniALBERT.** Compact recursive transformers that share parameters across layers ([arXiv](https://arxiv.org/abs/2210.06425)).
+- **Llama2-MedTuned.** Generative language models in 7B and 13B parameter versions, based on Llama 2 and instruction-tuned for biomedical tasks ([Artificial Intelligence in Medicine](https://pubmed.ncbi.nlm.nih.gov/39541861/)).
+- **PPACE.** A model that classifies pandemic research for the Pandemic PACT tracker ([arXiv](https://arxiv.org/abs/2407.10086)).
+- **ModernALBERT.** Recursive transformers improved with a mixture of LoRAs, released in 2025–26 after I left Oxford ([arXiv](https://arxiv.org/abs/2512.12880)).
+
+## By the numbers
+
+CompactBioBERT accounts for 76% of our all-time downloads. The second column of the chart tells a different story. In the 30 days ending on 17 December, TinyClinicalBERT and Bio-TinyBERT together accounted for 3,708 of the 6,790 downloads, or just under 55%.
+
+![](nlpie-downloads-2026-12-17.png){fig-alt="Hugging Face downloads for NLPIE’s ten most downloaded models and the remaining 13 combined. CompactBioBERT leads all time, and TinyClinicalBERT leads over the last 30 days." fig-align="center" width="100%"}
+
+*The two panels use different scales. Models are ordered by lifetime downloads.* [View full-size chart](nlpie-downloads-2026-12-17.png).
+
+I went back through the historical figures to see how CompactBioBERT had got so far ahead. In the eight days from 11 to 18 May 2025, its counter rose by about 7,200 a day. From 24 to 30 May it rose by just 40 in the entire week. On 1 June alone it went up by another 7,109.
+
+That pattern suggests an automated workload. Hugging Face counts certain requests for files such as `config.json`, even when the model weights are already on disk. I still don’t know who was making those requests or what they were doing with the model. [How Hugging Face counts downloads](https://huggingface.co/docs/hub/models-download-stats)
+
+## Beyond downloads
+
+A few public projects give a better idea of what people have done with the models.
+
+John Snow Labs adapted CompactBioBERT for [Spark NLP](https://sparknlp.org/2023/09/13/compact_biobert_en.html). That means someone working in Spark can use it to generate embeddings for biomedical text directly in their pipeline.
+
+Eight of our models are also listed in the Microsoft Foundry model catalogue, with deployment on Azure through the Hugging Face Inference Toolkit. They include [CompactBioBERT](https://ai.azure.com/catalog/models/nlpie-compact-biobert), [TinyBioBERT](https://ai.azure.com/catalog/models/nlpie-tiny-biobert), [DistilBioBERT](https://ai.azure.com/catalog/models/nlpie-distil-biobert), [Bio-TinyBERT](https://ai.azure.com/catalog/models/nlpie-bio-tinybert), [Bio-DistilBERT (uncased)](https://ai.azure.com/catalog/models/nlpie-bio-distilbert-uncased), [TinyClinicalBERT](https://ai.azure.com/catalog/models/nlpie-tiny-clinicalbert), [DistilClinicalBERT](https://ai.azure.com/catalog/models/nlpie-distil-clinicalbert) and [ClinicalMobileBERT](https://ai.azure.com/catalog/models/nlpie-clinical-mobilebert).
+
+I also found 13 public repositories on Hugging Face that list one of our models as a base. They include a [TinyClinicalBERT fine-tune for medical text classification](https://huggingface.co/fawern/tiny-clinicalbert-medical-text-classification) and [quantised versions of Llama2-MedTuned](https://huggingface.co/mradermacher/Llama2-MedTuned-13b-GGUF).
+
+## What we learned
+
+In our first biomedical study, the answer to “Which model would you recommend?” depended on where we drew the line on size. Below 30 million parameters, BioMobileBERT came out ahead. Above that threshold, DistilBioBERT and CompactBioBERT did best.
+
+Working with generative models adds further dimensions to the problem. How reliably does a model follow instructions or reason over the information it is given? How does it behave when adapted to a new domain? And what are the costs of achieving that performance, in terms of memory, compute and latency? The choice of model depends increasingly on how those trade-offs play out in the context in which it will be used.
+
+## What comes next
+
+NLPIE Research continues as an open, non-profit research initiative. We use the `oxford-legacy` tag to identify releases from our time at Oxford.
+
+The questions that interest me now span both model development and the use of models within larger AI systems. I’d like to explore how we can build more efficient models, adapt them to new domains and evaluate their capabilities under realistic constraints.
+
+If you have a research idea you would like to pursue with us, or would like to contribute to work already underway, I’d be glad to hear from you. Collaboration is voluntary, with contributions recognised through appropriate authorship and attribution.
+
+If you’ve used one of our models, I’d love to hear which one you chose, what you used it for and what you ended up changing. I’d be just as interested to hear why you switched to something else.
+
+## Thanks
+
+I’m grateful to my co-authors and collaborators at Oxford and elsewhere, and to everyone who has tested, adapted or written to us about these models.
+
+## How the numbers were collected
+
+The chart uses the Hugging Face API snapshot from 17 December 2026. The daily figures are differences between successive lifetime counts in the [Model Pulse archive](https://huggingface.co/datasets/modelpulse/model-pulse-data). The command below saves a fresh snapshot and prints the totals for the current collection.
+
+```bash
+snapshot="nlpie-downloads-$(date +%Y%m%d-%H%M%S).json"
+curl -fsSG 'https://huggingface.co/api/models' \
+  --data-urlencode 'author=nlpie' \
+  --data-urlencode 'expand[]=downloads' \
+  --data-urlencode 'expand[]=downloadsAllTime' \
+  --data-urlencode 'limit=100' \
+  -o "$snapshot" &&
+jq '{
+  models: length,
+  all_time: (map(.downloadsAllTime) | add),
+  last_30_days: (map(.downloads) | add)
+}' "$snapshot"
+```
